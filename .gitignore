@@ -1,0 +1,16 @@
+# Secrets and local settings: never commit these
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+credentials*.json
+
+# Tool and system files
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.wrangler/

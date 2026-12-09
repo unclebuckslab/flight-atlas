@@ -1,0 +1,5 @@
+# If @unclebuckslab (an organization) can't be requested as a reviewer, swap in
+# the founder's personal handle or a team.
+*                         @unclebuckslab
+/.github/                 @unclebuckslab
+/SECURITY.md              @unclebuckslab
