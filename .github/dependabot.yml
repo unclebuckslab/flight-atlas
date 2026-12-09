@@ -1,0 +1,9 @@
+# Updates arrive as pull requests for the founder to merge; nothing merges itself.
+# There are no workflows or package files yet; this starts working when one is added.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
