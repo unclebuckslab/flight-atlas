@@ -14,6 +14,6 @@ If private reporting isn't on yet, open an issue that says only "security contac
 
 ## What this repo never holds
 
-Passwords, API keys, tokens, personal data, or anything from an employer. Key names may appear in files; values never do.  The lab-wide rules are in the [security baseline](https://github.com/unclebuckslab/lab-hq/blob/main/handbook/SECURITY_BASELINE.md).
+Passwords, API keys, tokens, personal data, or anything from an employer. Key names may appear in files; values never do. The lab-wide rules are in the [security baseline](https://github.com/unclebuckslab/lab-hq/blob/main/handbook/SECURITY_BASELINE.md).
 
 Trip data is not stored here; it lives in the app's database. If you find personal trip details in this repo, report it as above.
